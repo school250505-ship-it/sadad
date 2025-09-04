@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #FFE4C4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;   /* 세로 화면 꽉 채움 */
+  width: 100vw;    /* 가로 화면 꽉 채움 */
+  overflow: hidden; /* 스크롤 방지 */
+}
+
+canvas {
+  background: #FFF8E7;
+  border: 3px solid #FF7F00;
+  border-radius: 10px;
+
+  /* 화면 크기에 맞게 비율 유지 */
+  max-height: 100%;
+  max-width: 100%;
+  aspect-ratio: 9 / 16;  /* 9:16 비율 고정 */
+}
